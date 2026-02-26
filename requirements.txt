@@ -1,0 +1,9 @@
+gradio>=4.44.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+Pillow>=10.0.0
+torch>=2.2.0
+transformers>=4.47.0
+accelerate>=0.34.0
+safetensors>=0.4.0
+git+https://github.com/huggingface/diffusers.git
